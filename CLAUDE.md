@@ -27,6 +27,22 @@ No `checksums-*.txt` sidecars — SHA-256 lives in `version.json`. GitHub always
 "Source code" zip/tar.gz links for the tag; those are not product packages (`.gitattributes`
 keeps them empty).
 
+## winget manifests
+
+The winget package is `QuietHoursSoftware.MemoryScreenSaverPlus` in `microsoft/winget-pkgs`. The manifest
+files are kept in the private source repo under `docs/winget/manifests/`, not here.
+
+Every version's `locale.en-US.yaml` must include this line, directly after `PublisherSupportUrl`:
+
+```
+PrivacyUrl: https://www.memoryscreensaverplus.com/faq.html
+```
+
+A winget moderator required it under repository policy 1.5.1 (PR 460322, December 2026), because the app
+reads the user's photo/video folders. A manifest without it will be sent back. When creating the manifest
+for a new version, copy it from the previous version and confirm the line is still there before opening
+the PR. If the privacy text moves to a different page, update the URL here and in the manifest.
+
 ## Publishing a release
 
 Run `scripts/Push-Release.ps1 [-Version <ver>]` from a machine with a local checkout of the
