@@ -43,6 +43,10 @@ reads the user's photo/video folders. A manifest without it will be sent back. W
 for a new version, copy it from the previous version and confirm the line is still there before opening
 the PR. If the privacy text moves to a different page, update the URL here and in the manifest.
 
+In `installer.yaml`, leave `DisplayVersion` out of `AppsAndFeaturesEntries` unless it differs from
+`PackageVersion`. The winget-pkgs validation bot flags a matching value and asks for it to be removed
+(PR 460322, December 2026). Copy new manifests from 2.9.51 or later; the 2.9.33 folder still has the old line.
+
 ## Publishing a release
 
 Run `scripts/Push-Release.ps1 [-Version <ver>]` from a machine with a local checkout of the
