@@ -15,20 +15,20 @@ installer binaries themselves. Release assets are installer binaries only; SHA-2
 `version.json`. Ignore GitHub's auto-generated "Source code" zip/tar.gz links.
 
 <!-- LATEST-RELEASE:BEGIN -->
-## Latest release: v2.9.51
+## Latest release: v2.12.45
 
-Download from the [v2.9.51 release page](https://github.com/jalijaak/MemoryScreenSaverPlusX_Release/releases/tag/v2.9.51):
+Download from the [v2.12.45 release page](https://github.com/jalijaak/MemoryScreenSaverPlusX_Release/releases/tag/v2.12.45):
 
 | Platform | File |
 |----------|------|
-| MemoryScreenSaverPlus-Setup-v2.9.51-win-x64.exe | [MemoryScreenSaverPlus-Setup-v2.9.51-win-x64.exe](https://github.com/jalijaak/MemoryScreenSaverPlusX_Release/releases/download/v2.9.51/MemoryScreenSaverPlus-Setup-v2.9.51-win-x64.exe) |
-| MemoryScreenSaverPlus-v2.9.51-macos-x64.tar.gz | [MemoryScreenSaverPlus-v2.9.51-macos-x64.tar.gz](https://github.com/jalijaak/MemoryScreenSaverPlusX_Release/releases/download/v2.9.51/MemoryScreenSaverPlus-v2.9.51-macos-x64.tar.gz) |
-| MemoryScreenSaverPlus-v2.9.51-macos-arm64.tar.gz | [MemoryScreenSaverPlus-v2.9.51-macos-arm64.tar.gz](https://github.com/jalijaak/MemoryScreenSaverPlusX_Release/releases/download/v2.9.51/MemoryScreenSaverPlus-v2.9.51-macos-arm64.tar.gz) |
+| MemoryScreenSaverPlus-Setup-v2.12.45-win-x64.exe | [MemoryScreenSaverPlus-Setup-v2.12.45-win-x64.exe](https://github.com/jalijaak/MemoryScreenSaverPlusX_Release/releases/download/v2.12.45/MemoryScreenSaverPlus-Setup-v2.12.45-win-x64.exe) |
+| MemoryScreenSaverPlus-v2.12.45-macos-x64.tar.gz | [MemoryScreenSaverPlus-v2.12.45-macos-x64.tar.gz](https://github.com/jalijaak/MemoryScreenSaverPlusX_Release/releases/download/v2.12.45/MemoryScreenSaverPlus-v2.12.45-macos-x64.tar.gz) |
+| MemoryScreenSaverPlus-v2.12.45-macos-arm64.tar.gz | [MemoryScreenSaverPlus-v2.12.45-macos-arm64.tar.gz](https://github.com/jalijaak/MemoryScreenSaverPlusX_Release/releases/download/v2.12.45/MemoryScreenSaverPlus-v2.12.45-macos-arm64.tar.gz) |
 
-Release notes: [release-notes/v2.9.51.md](release-notes/v2.9.51.md)
+Release notes: [release-notes/v2.12.45.md](release-notes/v2.12.45.md)
 
 SHA-256 hashes for each installer are in [version.json](version.json). Use the installer
-links above â€” ignore GitHub's auto-generated "Source code" zip/tar.gz (not product packages).
+links above - ignore GitHub's auto-generated "Source code" zip/tar.gz (not product packages).
 <!-- LATEST-RELEASE:END -->
 
 ## Windows: "Windows protected your PC"

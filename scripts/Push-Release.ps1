@@ -605,7 +605,7 @@ $AssetRows
 Release notes: [release-notes/v$Version.md](release-notes/v$Version.md)
 
 SHA-256 hashes for each installer are in [version.json](version.json). Use the installer
-links above — ignore GitHub's auto-generated "Source code" zip/tar.gz (not product packages).
+links above - ignore GitHub's auto-generated "Source code" zip/tar.gz (not product packages).
 $LatestEndMarker
 "@
 

@@ -1,8 +1,8 @@
 ﻿{
     "schemaVersion":  "2",
-    "version":  "2.9.51",
-    "releaseDate":  "2026-11-04",
-    "releaseNotes":  "https://github.com/jalijaak/MemoryScreenSaverPlusX_Release/releases/tag/v2.9.51",
+    "version":  "2.12.45",
+    "releaseDate":  "2026-12-28",
+    "releaseNotes":  "https://github.com/jalijaak/MemoryScreenSaverPlusX_Release/releases/tag/v2.12.45",
     "platforms":  {
                       "windows":  {
                                       "requirements":  {
@@ -16,10 +16,10 @@
                                       "installers":  [
                                                          {
                                                              "rid":  "win-x64",
-                                                             "filename":  "MemoryScreenSaverPlus-Setup-v2.9.51-win-x64.exe",
-                                                             "sha256":  "008d2d616472701ca7f3f439486465af99064bcc8ba83bbe631b4d4878221ec2",
-                                                             "size":  117164296,
-                                                             "url":  "https://github.com/jalijaak/MemoryScreenSaverPlusX_Release/releases/download/v2.9.51/MemoryScreenSaverPlus-Setup-v2.9.51-win-x64.exe"
+                                                             "filename":  "MemoryScreenSaverPlus-Setup-v2.12.45-win-x64.exe",
+                                                             "sha256":  "0a51998cfba57e0ff12e36d5514da25103668f2f822ffc9a799dee42d8cd88fe",
+                                                             "size":  57038240,
+                                                             "url":  "https://github.com/jalijaak/MemoryScreenSaverPlusX_Release/releases/download/v2.12.45/MemoryScreenSaverPlus-Setup-v2.12.45-win-x64.exe"
                                                          }
                                                      ]
                                   },
@@ -35,17 +35,17 @@
                                     "installers":  [
                                                        {
                                                            "rid":  "osx-x64",
-                                                           "filename":  "MemoryScreenSaverPlus-v2.9.51-macos-x64.tar.gz",
-                                                           "sha256":  "4cbb1cf6cde332ffc9f046b085f855eeb75f2e3ee8d17cb394558b8a2437b16d",
-                                                           "size":  94282333,
-                                                           "url":  "https://github.com/jalijaak/MemoryScreenSaverPlusX_Release/releases/download/v2.9.51/MemoryScreenSaverPlus-v2.9.51-macos-x64.tar.gz"
+                                                           "filename":  "MemoryScreenSaverPlus-v2.12.45-macos-x64.tar.gz",
+                                                           "sha256":  "27cd38e3c381ceb8ad3fdc4816bd59d5ebb8a9287cda07f3f900ff3f2cfbe860",
+                                                           "size":  94728399,
+                                                           "url":  "https://github.com/jalijaak/MemoryScreenSaverPlusX_Release/releases/download/v2.12.45/MemoryScreenSaverPlus-v2.12.45-macos-x64.tar.gz"
                                                        },
                                                        {
                                                            "rid":  "osx-arm64",
-                                                           "filename":  "MemoryScreenSaverPlus-v2.9.51-macos-arm64.tar.gz",
-                                                           "sha256":  "bf0c9a950436ca3018578e1a4192ed4cf7483deb51cb4b8cab00ec8182d6f0ad",
-                                                           "size":  76516878,
-                                                           "url":  "https://github.com/jalijaak/MemoryScreenSaverPlusX_Release/releases/download/v2.9.51/MemoryScreenSaverPlus-v2.9.51-macos-arm64.tar.gz"
+                                                           "filename":  "MemoryScreenSaverPlus-v2.12.45-macos-arm64.tar.gz",
+                                                           "sha256":  "a748f109f8bf6c88548aeb4b1248f0c9c5b18f3806ca3726023e71f58c450c73",
+                                                           "size":  76964576,
+                                                           "url":  "https://github.com/jalijaak/MemoryScreenSaverPlusX_Release/releases/download/v2.12.45/MemoryScreenSaverPlus-v2.12.45-macos-arm64.tar.gz"
                                                        }
                                                    ]
                                 }
