@@ -5,6 +5,10 @@ a cross-platform (Windows 10+ / macOS 12+) screensaver, live-presentation, and s
 application. The application source lives in a separate, private repository - this repo
 holds only release notes and pointers to the installers.
 
+- Website: [memoryscreensaverplus.com](https://www.memoryscreensaverplus.com/), with screenshots, guides and the [FAQ](https://www.memoryscreensaverplus.com/faq.html)
+- Microsoft Store: [Memory Screen Saver Plus](https://apps.microsoft.com/detail/xpdfdxf13ch2wn) for Windows 11 and 10
+- Setup guides: [several monitors on Windows](https://www.memoryscreensaverplus.com/multi-monitor-screensaver-windows.html) and [installing on a Mac](https://www.memoryscreensaverplus.com/install-on-macos.html)
+
 No separate .NET runtime, codec, or media player install is required - each installer is
 self-contained and bundles everything it needs.
 
